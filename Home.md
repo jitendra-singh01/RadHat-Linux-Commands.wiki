@@ -1,1 +1,1 @@
-Welcome to the RadHat-Linux-Commands wiki!
+Welcome to the RedHat-Linux-Commands wiki!
